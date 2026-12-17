@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # ⚡ awesome-web3-skill
 
 > A curated list of AI agent skills, MCP servers, and frameworks for Web3 — covering onchain execution, CeFi, on-chain data, security, and agent infrastructure.
